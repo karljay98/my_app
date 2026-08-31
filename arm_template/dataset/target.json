@@ -1,0 +1,121 @@
+{
+	"name": "target",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "Source_bronze",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"folderPath": "source_data",
+				"fileSystem": "bronze"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": [
+			{
+				"name": "name",
+				"type": "String"
+			},
+			{
+				"name": "MDVP:Fo(Hz)",
+				"type": "String"
+			},
+			{
+				"name": "MDVP:Fhi(Hz)",
+				"type": "String"
+			},
+			{
+				"name": "MDVP:Flo(Hz)",
+				"type": "String"
+			},
+			{
+				"name": "MDVP:Jitter(%)",
+				"type": "String"
+			},
+			{
+				"name": "MDVP:Jitter(Abs)",
+				"type": "String"
+			},
+			{
+				"name": "MDVP:RAP",
+				"type": "String"
+			},
+			{
+				"name": "MDVP:PPQ",
+				"type": "String"
+			},
+			{
+				"name": "Jitter:DDP",
+				"type": "String"
+			},
+			{
+				"name": "MDVP:Shimmer",
+				"type": "String"
+			},
+			{
+				"name": "MDVP:Shimmer(dB)",
+				"type": "String"
+			},
+			{
+				"name": "Shimmer:APQ3",
+				"type": "String"
+			},
+			{
+				"name": "Shimmer:APQ5",
+				"type": "String"
+			},
+			{
+				"name": "MDVP:APQ",
+				"type": "String"
+			},
+			{
+				"name": "Shimmer:DDA",
+				"type": "String"
+			},
+			{
+				"name": "NHR",
+				"type": "String"
+			},
+			{
+				"name": "HNR",
+				"type": "String"
+			},
+			{
+				"name": "status",
+				"type": "String"
+			},
+			{
+				"name": "RPDE",
+				"type": "String"
+			},
+			{
+				"name": "DFA",
+				"type": "String"
+			},
+			{
+				"name": "spread1",
+				"type": "String"
+			},
+			{
+				"name": "spread2",
+				"type": "String"
+			},
+			{
+				"name": "D2",
+				"type": "String"
+			},
+			{
+				"name": "PPE",
+				"type": "String"
+			}
+		]
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

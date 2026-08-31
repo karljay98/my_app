@@ -1,0 +1,48 @@
+{
+	"name": "First_pipeline",
+	"properties": {
+		"activities": [
+			{
+				"name": "Message",
+				"type": "SetVariable",
+				"dependsOn": [
+					{
+						"activity": "Wait1",
+						"dependencyConditions": [
+							"Succeeded"
+						]
+					}
+				],
+				"policy": {
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"variableName": "Message",
+					"value": "\"Hello World\""
+				}
+			},
+			{
+				"name": "Wait1",
+				"type": "Wait",
+				"dependsOn": [],
+				"userProperties": [],
+				"typeProperties": {
+					"waitTimeInSeconds": 5
+				}
+			}
+		],
+		"variables": {
+			"Message": {
+				"type": "String"
+			}
+		},
+		"annotations": [
+			"Finance",
+			"Sales"
+		],
+		"lastPublishTime": "2026-03-03T11:10:36Z"
+	},
+	"type": "Microsoft.DataFactory/factories/pipelines"
+}
