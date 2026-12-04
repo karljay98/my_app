@@ -1,0 +1,15 @@
+{
+	"name": "kjwd366schema",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "a9fa3164-f7e7-4e72-adad-bd4ca75b87d4",
+		"tenantId": "f552c1d2-b0e4-4a9a-9322-111f70f22fc4"
+	}
+}
